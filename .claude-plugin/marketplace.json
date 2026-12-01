@@ -1,0 +1,14 @@
+{
+  "name": "reelfinery",
+  "description": "AI media generation plugins for Claude Code: video, image, voice, music and 3D through one MCP server.",
+  "owner": {
+    "name": "Reelfinery"
+  },
+  "plugins": [
+    {
+      "name": "reelfinery",
+      "source": "./",
+      "description": "52 AI media tools plus a director skill: generate and edit video, images, voiceovers, music and 3D from chat. Free cost quote before every job; only successful generations are charged."
+    }
+  ]
+}

@@ -56,6 +56,17 @@ npx skills add lizhenhub/reelfinery-mcp
 
 Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI and 70+ more agents via the [skills CLI](https://github.com/vercel-labs/skills). Choose `reelfinery` when prompted. After install, just tell your agent what you want — "make a 30s UGC ad for this product" — and the skill drives the rest.
 
+## Install as a Claude Code plugin (marketplace)
+
+This repo is also a Claude Code plugin marketplace. It bundles the same director skill and can register the remote MCP server for you:
+
+```bash
+claude plugin marketplace add lizhenhub/reelfinery-mcp
+claude plugin install reelfinery@reelfinery
+```
+
+After installing, tell Claude what to make — "a 15s product ad with voiceover" — and the skill plans the scenes, quotes the cost first, then generates.
+
 ## Authentication
 
 Two options, both first-class:
