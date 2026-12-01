@@ -5,6 +5,20 @@
   "description": "52 AI media tools: video, image, voice, music, 3D. Billed per second; only success is charged.",
   "version": "1.3.0",
   "websiteUrl": "https://reelfinery.com",
+  "repository": {
+    "url": "https://github.com/lizhenhub/reelfinery-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@reelfinery/mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
   "icons": [
     {
       "src": "https://reelfinery.com/apple-touch-icon.png",
