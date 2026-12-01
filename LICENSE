@@ -1,0 +1,13 @@
+Copyright (c) 2026 Reelfinery
+
+This repository contains documentation, connection guides and configuration
+samples for the Reelfinery hosted MCP service.
+
+You may copy, reuse and adapt the contents of this repository for the purpose
+of connecting software clients to the Reelfinery service, including in your
+own documentation, with attribution. Everything else — the Reelfinery name,
+branding assets, and the service implementation itself — is proprietary and
+may not be redistributed.
+
+The Reelfinery service is provided under the terms published at
+https://reelfinery.com/legal/. Questions: support@reelfinery.com

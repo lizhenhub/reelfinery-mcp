@@ -1,0 +1,89 @@
+# Reelfinery MCP Server
+
+[![Glama connector score](https://glama.ai/mcp/connectors/com.reelfinery/reelfinery/badges/score.svg)](https://glama.ai/mcp/connectors/com.reelfinery/reelfinery)
+
+**Reelfinery** is a hosted [Model Context Protocol](https://modelcontextprotocol.io) server that gives any MCP client **52 production AI media tools** — video, images, voice, music, talking avatars, recurring characters and 3D — through one remote endpoint:
+
+```
+https://reelfinery.com/mcp
+```
+
+There is nothing to clone, build or host. Point your client at the URL, authenticate once (OAuth in your browser, or an API key), and your agent can storyboard, generate, dub, caption and deliver finished files.
+
+| Category | What you get |
+|---|---|
+| 🎬 Video | Text/image → video on Seedance 2.5, Kling v4, Veo 3.1, Hailuo, Grok Imagine · video extension · long-video → Reels · motion transfer · dubbing · lipsync |
+| 🖼 Images | Nano Banana 2.1, Seedream 5.5, GPT Image 2.6, FLUX 3, Recraft · instruction-based editing · product photoshoots · background removal · upscaling |
+| 🎙 Voice | 251 named voices in 30+ languages across 8 TTS engines · voice cloning (consent-gated) · voice design |
+| 🎵 Audio | Full songs with vocals · background music · sound effects · stem isolation · transcription |
+| 🧍 Characters | Talking avatars (Omni-Human 2.0, Skyreels) · recurring named characters saved to your account |
+| 🧊 3D | Text/image → GLB models · auto-rigging · animation · re-texturing |
+| 🧰 Utility | Free exact-cost quoting (`estimate_generation`) · job tracking · account balance · trim/reframe/caption editing · frame interpolation |
+
+## Quick connect (30 seconds)
+
+**Claude Code / Claude Desktop (recommended):**
+
+```bash
+claude mcp add --transport http reelfinery https://reelfinery.com/mcp
+```
+
+**Any client that takes a remote MCP URL** (ChatGPT connectors, Cursor, VS Code, Cline, Gemini CLI): enter the URL above. Your browser opens once for sign-in — the server speaks OAuth 2.0 with dynamic client registration (RFC 7591) and PKCE, so most clients need **zero manual configuration**.
+
+**stdio-only clients** (older Claude Desktop builds, 5ire, any client without remote MCP support): use the thin bridge package:
+
+```json
+{
+  "mcpServers": {
+    "reelfinery": {
+      "command": "npx",
+      "args": ["-y", "@reelfinery/mcp"]
+    }
+  }
+}
+```
+
+Per-client step-by-step guides are in [`clients/`](clients/). Agent-readable install instructions: [`llms-install.md`](llms-install.md).
+
+## Authentication
+
+Two options, both first-class:
+
+1. **OAuth (default).** The client discovers `/.well-known/oauth-authorization-server`, registers itself dynamically, and your browser signs you in. No key handling.
+2. **API key.** Sign up at [reelfinery.com](https://reelfinery.com) (100 free credits, no card), open **Account → Create API key**, and pass `Authorization: Bearer rfk_…` as a header. Every client guide in [`clients/`](clients/) shows both paths.
+
+## Pricing — every price in the open
+
+- **$0.01 = 1 credit.** New accounts get **100 free credits, no card**. Credits never expire.
+- **Pay as you go: $10 = 1,000 credits.** Video bills per second of actual output (standard tier from 9 cr/s, 480p drafts from 5.4 cr/s), speech per 1,000 characters (from 9 cr), transcription per minute.
+- **Charged on success only.** A failed generation costs nothing — the reserved credits return automatically.
+- **Quote-first workflow.** The free `estimate_generation` tool returns the exact credit + USD cost for any planned call *before* it runs, so agents can show you the price and wait for approval.
+
+Full computed price table: [reelfinery.com/pricing](https://reelfinery.com/pricing/). Optional subscriptions are listed there too.
+
+## Deliverables, not demos
+
+Tools return finished files as URLs — MP4 video, PNG images, WAV audio, GLB 3D models — ready to post or hand to the next step in your pipeline. Transcription, dubbing and caption tools work on your uploaded footage; image tools accept URLs or base64.
+
+## Documentation
+
+- **Full docs & connection guides:** [reelfinery.com/docs](https://reelfinery.com/docs/)
+- **All 52 tools with models and per-unit prices:** [reelfinery.com/models](https://reelfinery.com/models/) · [pricing.md](https://reelfinery.com/pricing.md) (machine-readable)
+- **Claude Code plugin** with a 35-scene director skill (scripts for free, quotes before spending): [`lizhenhub/reelfinery-marketplace`](https://github.com/lizhenhub/reelfinery-marketplace) — `/plugin marketplace add lizhenhub/reelfinery-marketplace`
+- **Registry entry:** listed in the official MCP Registry as `com.reelfinery/reelfinery` ([server.json](server.json))
+- **Glama connector page:** [glama.ai/mcp/connectors/com.reelfinery/reelfinery](https://glama.ai/mcp/connectors/com.reelfinery/reelfinery)
+
+## Security notes
+
+- Transport is HTTPS-only Streamable HTTP (MCP 2025-11-25 spec).
+- OAuth uses PKCE (S256); authorization codes are single-use and expire in 10 minutes; access tokens are stored hashed server-side.
+- Voice cloning and avatar tools are consent-gated: you must confirm you own the voice/likeness you upload.
+- API keys and OAuth tokens map to the same account and credit balance; revoking either cuts access immediately.
+
+## Support
+
+Questions, bugs or abuse reports: **support@reelfinery.com**
+
+---
+
+© Reelfinery. This repository contains documentation and configuration samples only; the Reelfinery service and source code are proprietary.

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "reelfinery": {
+      "type": "streamableHttp",
+      "url": "https://reelfinery.com/mcp",
+      "headers": {
+        "Authorization": "Bearer rfk_YOUR_KEY"
+      },
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}

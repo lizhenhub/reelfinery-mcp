@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "reelfinery": {
+      "command": "npx",
+      "args": ["-y", "@reelfinery/mcp"]
+    }
+  }
+}

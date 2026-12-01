@@ -1,0 +1,10 @@
+// VS Code (1.101+) — put this in .vscode/mcp.json or user settings "mcp".
+// GitHub Copilot / VS Code speak remote MCP over HTTP with OAuth.
+{
+  "servers": {
+    "reelfinery": {
+      "type": "http",
+      "url": "https://reelfinery.com/mcp"
+    }
+  }
+}
