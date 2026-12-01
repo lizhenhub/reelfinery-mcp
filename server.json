@@ -3,7 +3,7 @@
   "name": "com.reelfinery/reelfinery",
   "title": "Reelfinery",
   "description": "52 AI media tools: video, image, voice, music, 3D. Billed per second; only success is charged.",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "websiteUrl": "https://reelfinery.com",
   "repository": {
     "url": "https://github.com/lizhenhub/reelfinery-mcp",
