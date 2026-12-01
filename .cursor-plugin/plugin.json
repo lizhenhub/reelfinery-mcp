@@ -1,0 +1,21 @@
+{
+  "name": "reelfinery",
+  "displayName": "Reelfinery",
+  "version": "1.3.2",
+  "description": "57 hosted AI media tools for agents: text/image-to-video, image generation and editing, 251 named voices, voice cloning, music, sound effects, talking avatars, lipsync, transcription and text-to-3D. Free exact-cost quote before every job; only successful generations are charged.",
+  "author": {
+    "name": "Reelfinery"
+  },
+  "homepage": "https://reelfinery.com",
+  "repository": "https://github.com/lizhenhub/reelfinery-mcp",
+  "license": "MIT",
+  "keywords": [
+    "ai-video",
+    "image-generation",
+    "voice",
+    "music",
+    "3d",
+    "mcp"
+  ],
+  "logo": "logo-400.png"
+}
