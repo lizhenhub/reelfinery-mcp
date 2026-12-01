@@ -19,6 +19,7 @@ There is nothing to clone, build or host. Point your client at the URL, authenti
 | 🎵 Audio | Full songs with vocals · background music · sound effects · stem isolation · transcription |
 | 🧍 Characters | Talking avatars (Omni-Human 2.0, Skyreels) · recurring named characters saved to your account |
 | 🧊 3D | Text/image → GLB models · auto-rigging · animation · re-texturing |
+| 🎬 One-shot film | `create_campaign_video`: real multi-shot clips + one consistent character + voiceover + captions + MP4 in a single call |
 | 🧰 Utility | Free exact-cost quoting (`estimate_generation`) · job tracking · account balance · trim/reframe/caption editing · frame interpolation |
 
 ## Quick connect (30 seconds)
@@ -61,7 +62,7 @@ Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI and 70+ more agents 
 This repo is also a Claude Code plugin marketplace. It bundles the same director skill and can register the remote MCP server for you:
 
 ```bash
-claude plugin marketplace add lizhenhub/reelfinery-mcp
+claude plugin marketplace add lizhenhub/reelfinery-marketplace
 claude plugin install reelfinery@reelfinery
 ```
 

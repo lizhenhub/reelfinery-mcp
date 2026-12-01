@@ -1,7 +1,7 @@
 {
   "name": "reelfinery",
   "description": "AI media generation for Claude Code: 57 tools for video, image, voice, music and 3D, plus a director skill that plans scenes, quotes costs before spending and routes across 35 use cases.",
-  "version": "1.0.0",
+  "version": "1.3.2",
   "author": {
     "name": "Reelfinery"
   },
