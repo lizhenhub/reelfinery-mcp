@@ -1,6 +1,18 @@
 ---
 name: reelfinery
-description: Turn a one-line idea into a finished, ready-to-post video, image, voiceover, ad or film — without switching apps. Use whenever the user wants to make or edit short videos, Reels, TikToks, product ads, UGC ads, explainers, multi-shot films, storyboards, voiceovers, voice cloning, background music, sound effects, avatars, recurring characters, captions, long-video-to-Reels cuts, image generation/editing, product photoshoots or motion graphics. ALSO use for: dubbing/localizing video into other languages, lip-sync, transcription/subtitles, text/image-to-3D models (GLB), saving and reusing named characters, choosing voices or the right model, HTML/CSS pixel-level animation, instruction-based image editing (Kontext/Seedream), video extension, motion/performance transfer, character animation, and multi-provider speech. The assistant writes scripts itself (free), gets approval before spending, and delegates synthesis to the Reelfinery pipeline. Delivers finished MP4/images/audio/GLB files, never raw generations.
+description: >-
+  Turn a one-line idea into a finished, ready-to-post video, image, voiceover, ad or film —
+  without switching apps. Use whenever the user wants to make or edit short videos, Reels,
+  TikToks, product ads, UGC ads, explainers, multi-shot films, storyboards, voiceovers, voice
+  cloning, background music, sound effects, avatars, recurring characters, captions,
+  long-video-to-Reels cuts, image generation/editing, product photoshoots or motion graphics.
+  ALSO use for dubbing/localizing video into other languages, lip-sync, transcription/subtitles,
+  text/image-to-3D models (GLB), saving and reusing named characters, choosing voices or the
+  right model, HTML/CSS pixel-level animation, instruction-based image editing
+  (Kontext/Seedream), video extension, motion/performance transfer, character animation, and
+  multi-provider speech. The assistant writes scripts itself (free), gets approval before
+  spending, and delegates synthesis to the Reelfinery pipeline. Delivers finished
+  MP4/images/audio/GLB files, never raw generations.
 license: Proprietary
 allowed-tools: Bash(node:*), Read, Write
 metadata:
