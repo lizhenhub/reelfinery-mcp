@@ -90,7 +90,7 @@ Tools return finished files as URLs — MP4 video, PNG images, WAV audio, GLB 3D
 ## Documentation
 
 - **Full docs & connection guides:** [reelfinery.com/docs](https://reelfinery.com/docs/)
-- **All 52 tools with models and per-unit prices:** [reelfinery.com/models](https://reelfinery.com/models/) · [pricing.md](https://reelfinery.com/pricing.md) (machine-readable)
+- **All 57 tools with models and per-unit prices:** [reelfinery.com/models](https://reelfinery.com/models/) · [pricing.md](https://reelfinery.com/pricing.md) (machine-readable)
 - **Claude Code plugin** with a 35-scene director skill (scripts for free, quotes before spending): [`lizhenhub/reelfinery-marketplace`](https://github.com/lizhenhub/reelfinery-marketplace) — `/plugin marketplace add lizhenhub/reelfinery-marketplace`
 - **Registry entry:** listed in the official MCP Registry as `com.reelfinery/reelfinery` ([server.json](server.json))
 - **Glama connector page:** [glama.ai/mcp/connectors/com.reelfinery/reelfinery](https://glama.ai/mcp/connectors/com.reelfinery/reelfinery)
