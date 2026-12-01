@@ -1,6 +1,7 @@
 # Reelfinery MCP Server
 
 [![Glama connector score](https://glama.ai/mcp/connectors/com.reelfinery/reelfinery/badges/score.svg)](https://glama.ai/mcp/connectors/com.reelfinery/reelfinery)
+[![skills.sh installs](https://skills.sh/b/lizhenhub/reelfinery-mcp)](https://skills.sh/lizhenhub/reelfinery-mcp)
 
 **Reelfinery** is a hosted [Model Context Protocol](https://modelcontextprotocol.io) server that gives any MCP client **52 production AI media tools** — video, images, voice, music, talking avatars, recurring characters and 3D — through one remote endpoint:
 
@@ -44,6 +45,16 @@ claude mcp add --transport http reelfinery https://reelfinery.com/mcp
 ```
 
 Per-client step-by-step guides are in [`clients/`](clients/). Agent-readable install instructions: [`llms-install.md`](llms-install.md).
+
+## Install as an Agent Skill (one command, 75+ agents)
+
+Beyond the raw tools, this repo ships a full **director skill** (`SKILL.md` + 18 scene references): it teaches your agent the whole production workflow — scene routing across 35 use cases, free script/storyboard planning, quote-first cost approval via `estimate_generation`, consent gates on likeness features, and per-scene playbooks (Reels, UGC ads, films, dubbing, avatars, 3D and more).
+
+```bash
+npx skills add lizhenhub/reelfinery-mcp
+```
+
+Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI and 70+ more agents via the [skills CLI](https://github.com/vercel-labs/skills). Choose `reelfinery` when prompted. After install, just tell your agent what you want — "make a 30s UGC ad for this product" — and the skill drives the rest.
 
 ## Authentication
 
