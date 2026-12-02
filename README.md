@@ -2,6 +2,7 @@
 
 [![Glama connector score](https://glama.ai/mcp/connectors/com.reelfinery/reelfinery/badges/score.svg)](https://glama.ai/mcp/connectors/com.reelfinery/reelfinery)
 [![skills.sh installs](https://skills.sh/b/lizhenhub/reelfinery-mcp)](https://skills.sh/lizhenhub/reelfinery-mcp)
+[![Listed on mcp.so](https://img.shields.io/badge/listed%20on-mcp.so-blue)](https://mcp.so/servers/reelfinery)
 
 **Reelfinery** is a hosted [Model Context Protocol](https://modelcontextprotocol.io) server that gives any MCP client **57 production AI media tools** — video, images, voice, music, talking avatars, recurring characters and 3D — through one remote endpoint:
 
