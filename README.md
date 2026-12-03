@@ -12,6 +12,15 @@ https://reelfinery.com/mcp
 
 There is nothing to clone, build or host. Point your client at the URL, authenticate once (OAuth in your browser, or an API key), and your agent can storyboard, generate, dub, caption and deliver finished files.
 
+## Links
+
+- **Website:** [https://reelfinery.com](https://reelfinery.com)
+- **Remote MCP endpoint:** [https://reelfinery.com/mcp](https://reelfinery.com/mcp)
+- **Pricing (computed per-tool):** [https://reelfinery.com/pricing/](https://reelfinery.com/pricing/)
+- **Docs & client guides:** [https://reelfinery.com/docs/](https://reelfinery.com/docs/)
+- **All 57 tools with models & prices:** [https://reelfinery.com/models/](https://reelfinery.com/models/)
+- **GitHub repo:** [https://github.com/lizhenhub/reelfinery-mcp](https://github.com/lizhenhub/reelfinery-mcp)
+
 | Category | What you get |
 |---|---|
 | 🎬 Video | Text/image → video on Seedance 2.5, Kling v4, Veo 3.1, Hailuo, Grok Imagine · video extension · long-video → Reels · motion transfer · dubbing · lipsync |
