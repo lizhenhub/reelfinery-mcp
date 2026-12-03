@@ -1,6 +1,7 @@
 # Reelfinery MCP Server
 
 [![Glama connector score](https://glama.ai/mcp/connectors/com.reelfinery/reelfinery/badges/score.svg)](https://glama.ai/mcp/connectors/com.reelfinery/reelfinery)
+[![reelfinery-mcp MCP server](https://glama.ai/mcp/servers/lizhenhub/reelfinery-mcp/badges/score.svg)](https://glama.ai/mcp/servers/lizhenhub/reelfinery-mcp)
 [![skills.sh installs](https://skills.sh/b/lizhenhub/reelfinery-mcp)](https://skills.sh/lizhenhub/reelfinery-mcp)
 [![Listed on mcp.so](https://img.shields.io/badge/listed%20on-mcp.so-blue)](https://mcp.so/servers/reelfinery)
 
