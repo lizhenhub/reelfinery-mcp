@@ -39,7 +39,7 @@
           },
           "watermark": {
             "type": "boolean",
-            "description": "Add a \"Made with Reelfinery\" watermark (default true on the free tier)"
+            "description": "Add a \"Made with Reelfinery · reelfinery.com\" watermark (default true on the free tier)"
           },
           "script": {
             "type": "object",
@@ -1458,7 +1458,7 @@
           },
           "watermark": {
             "type": "boolean",
-            "description": "Add \"Made with Reelfinery\" watermark (default true on free tier)"
+            "description": "Add \"Made with Reelfinery · reelfinery.com\" watermark (default true on free tier)"
           }
         },
         "required": [
