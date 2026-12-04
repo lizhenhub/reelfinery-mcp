@@ -1,0 +1,14 @@
+{
+  "name": "reelfinery-zapier",
+  "version": "0.1.0",
+  "description": "Reelfinery on Zapier: generate video, images, voiceovers, music and 3D from any Zap.",
+  "main": "index.js",
+  "scripts": {
+    "test": "zapier validate",
+    "push": "zapier push"
+  },
+  "dependencies": {
+    "zapier-platform-core": "^16.0.0"
+  },
+  "private": true
+}
