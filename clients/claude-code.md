@@ -22,7 +22,7 @@ Create a key at **reelfinery.com → Account → Create API key**.
 /mcp
 ```
 
-`reelfinery` should list **57 tools**. Try the free `estimate_generation` tool first.
+`reelfinery` should list **59 tools**. Try the free `estimate_generation` tool first.
 
 ### Claude Code plugin (recommended companion)
 

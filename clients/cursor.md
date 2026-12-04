@@ -37,4 +37,4 @@ Create the key at **reelfinery.com → Account → Create API key** (100 free cr
 
 ## Verify
 
-The MCP panel shows `reelfinery` with **57 tools** and a green dot. Call the free `estimate_generation` tool to confirm end-to-end.
+The MCP panel shows `reelfinery` with **59 tools** and a green dot. Call the free `estimate_generation` tool to confirm end-to-end.

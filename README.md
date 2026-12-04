@@ -5,7 +5,7 @@
 [![skills.sh installs](https://skills.sh/b/lizhenhub/reelfinery-mcp)](https://skills.sh/lizhenhub/reelfinery-mcp)
 [![Listed on mcp.so](https://img.shields.io/badge/listed%20on-mcp.so-blue)](https://mcp.so/servers/reelfinery)
 
-**Reelfinery** is a hosted [Model Context Protocol](https://modelcontextprotocol.io) server that gives any MCP client **57 production AI media tools** — video, images, voice, music, talking avatars, recurring characters and 3D — through one remote endpoint:
+**Reelfinery** is a hosted [Model Context Protocol](https://modelcontextprotocol.io) server that gives any MCP client **59 production AI media tools** — video, images, voice, music, talking avatars, recurring characters and 3D — through one remote endpoint:
 
 ```
 https://reelfinery.com/mcp
@@ -19,7 +19,7 @@ There is nothing to clone, build or host. Point your client at the URL, authenti
 - **Remote MCP endpoint:** [https://reelfinery.com/mcp](https://reelfinery.com/mcp)
 - **Pricing (computed per-tool):** [https://reelfinery.com/pricing/](https://reelfinery.com/pricing/)
 - **Docs & client guides:** [https://reelfinery.com/docs/](https://reelfinery.com/docs/)
-- **All 57 tools with models & prices:** [https://reelfinery.com/models/](https://reelfinery.com/models/)
+- **All 59 tools with models & prices:** [https://reelfinery.com/models/](https://reelfinery.com/models/)
 - **GitHub repo:** [https://github.com/lizhenhub/reelfinery-mcp](https://github.com/lizhenhub/reelfinery-mcp)
 
 | Category | What you get |
@@ -102,7 +102,7 @@ Tools return finished files as URLs — MP4 video, PNG images, WAV audio, GLB 3D
 ## Documentation
 
 - **Full docs & connection guides:** [reelfinery.com/docs](https://reelfinery.com/docs/)
-- **All 57 tools with models and per-unit prices:** [reelfinery.com/models](https://reelfinery.com/models/) · [pricing.md](https://reelfinery.com/pricing.md) (machine-readable)
+- **All 59 tools with models and per-unit prices:** [reelfinery.com/models](https://reelfinery.com/models/) · [pricing.md](https://reelfinery.com/pricing.md) (machine-readable)
 - **Claude Code plugin** with a 35-scene director skill (scripts for free, quotes before spending): [`lizhenhub/reelfinery-marketplace`](https://github.com/lizhenhub/reelfinery-marketplace) — `/plugin marketplace add lizhenhub/reelfinery-marketplace`
 - **Registry entry:** listed in the official MCP Registry as `com.reelfinery/reelfinery` ([server.json](server.json))
 - **Glama connector page:** [glama.ai/mcp/connectors/com.reelfinery/reelfinery](https://glama.ai/mcp/connectors/com.reelfinery/reelfinery)

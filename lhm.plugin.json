@@ -4,7 +4,7 @@
   "version": "1.3.2",
   "author": "Reelfinery",
   "authorUrl": "https://github.com/lizhenhub",
-  "description": "Hosted MCP server with 57 AI media tools for video, image, voice, music, talking avatars, dubbing and 3D. Remote Streamable HTTP with OAuth/API key; quoted up front and charged only when generation succeeds.",
+  "description": "Hosted MCP server with 59 AI media tools for video, image, voice, music, talking avatars, dubbing and 3D. Remote Streamable HTTP with OAuth/API key; quoted up front and charged only when generation succeeds.",
   "homepage": "https://reelfinery.com",
   "cloudEndpoint": "https://reelfinery.com/mcp",
   "icon": "🎬",

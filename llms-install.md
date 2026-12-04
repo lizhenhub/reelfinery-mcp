@@ -45,7 +45,7 @@ Optional environment variables: `REELFINERY_MCP_URL` (override endpoint, default
 ## Verify the install
 
 1. `initialize` → capability negotiation succeeds.
-2. `tools/list` → **57 tools**.
+2. `tools/list` → **59 tools**.
 3. Call a free tool first: `estimate_generation` (exact cost quote) or `list_voices`. A successful response confirms transport + auth.
 4. First paid call: always quote with `estimate_generation` and get user approval before spending. Only successful generations are charged.
 
