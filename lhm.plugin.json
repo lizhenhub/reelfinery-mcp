@@ -175,7 +175,7 @@
     },
     {
       "name": "generate_image",
-      "description": "Generate a commercial-use image, 9 models: nano-banana-2.1 (default, 12cr=$0.12, Google) | seedream (7cr=$0.07, Seedream 5.5, cheapest named tier, transparent background supported) | recraft (12cr, brand illustration, 18 styles) | flux3 (15cr, FLUX 3 flagship, 14 aspect ratios up to 4k) | gpt-image (16cr, OpenAI GPT Image 2.6) | kling-image (20cr, Kling Image v4.0 up to 8k) | kling-multiview (25cr, one consistent 4-view set for e-commerce/character design) | grok (24cr) | nano-banana-pro (42cr, up to 4k). Use for storyboard shots, social posts, product scenes; to modify an existing image use edit_image instead. Billed on success only.",
+      "description": "Generate a commercial-use image, 10 models: nano-banana-3 (15cr=$0.15, Nano Banana 3, newest, up to 8K) | nano-banana-2.1 (default, 12cr=$0.12, Google) | seedream (7cr=$0.07, Seedream 5.5, cheapest named tier, transparent background supported) | recraft (12cr, brand illustration, 18 styles) | flux3 (15cr, FLUX 3 flagship, 14 aspect ratios up to 4k) | gpt-image (16cr, OpenAI GPT Image 2.6) | kling-image (20cr, Kling Image v4.0 up to 8k) | kling-multiview (25cr, one consistent 4-view set for e-commerce/character design) | grok (24cr) | nano-banana-pro (42cr, up to 4k). Use for storyboard shots, social posts, product scenes; to modify an existing image use edit_image instead. Billed on success only.",
       "inputSchema": {
         "type": "object",
         "properties": {

@@ -43,7 +43,7 @@ Match the user's request to a scene, then **read the matching file in `reference
 
 | # | Scene | Trigger (user says…) | Reference | Tool | Status |
 |---|---|---|---|---|---|
-| 1 | Generate image | "make/edit an image", "generate a photo" | `references/image.md` | `generate_image` (9 models: Nano Banana 2.1 / **Seedream $0.07 cheapest** / Recraft / **FLUX 3** / **GPT Image 2.6** / **Kling Image v4.0** / **Kling Multiview 4-up** / Grok / Nano Banana Pro) | ✅ live |
+| 1 | Generate image | "make/edit an image", "generate a photo" | `references/image.md` | `generate_image` (10 models: **Nano Banana 3 $0.15, newest, up to 8K** / Nano Banana 2.1 / **Seedream $0.07 cheapest** / Recraft / **FLUX 3** / **GPT Image 2.6** / **Kling Image v4.0** / **Kling Multiview 4-up** / Grok / Nano Banana Pro) | ✅ live |
 | 2 | Product photoshoot | "product photos from one pic", "ad stills" | `references/product-photoshoot.md` | `product_photoshoot` | ✅ live |
 | 3 | Generate video | "make a clip/video", "animate this image" | `references/video.md` | `create_video_job` | ✅ live |
 | 4 | Plan a video | "plan", "script + shot list", "before I spend" | `references/plan.md` | (LLM only) | ✅ live (free) |
@@ -116,7 +116,7 @@ This MCP server runs in the cloud. Users only need a URL and a key:
 **Media generation:**
 | Tool | Cost | Key args | Gate |
 |---|---|---|---|
-| `generate_image` | $0.07–$0.42 | `prompt`, `model` (nano-banana-2.1 / **seedream $0.07** / recraft (add `style`) / **flux3 $0.15** / **gpt-image $0.16** / **kling-image $0.20** / **kling-multiview $0.25** / grok / nano-banana-pro), `aspect`, `resolution` (kling up to 8k), `outputFormat` | — |
+| `generate_image` | $0.07–$0.42 | `prompt`, `model` (nano-banana-2.1 / **nano-banana-3 $0.15, newest, up to 8K** / **seedream $0.07** / recraft (add `style`) / **flux3 $0.15** / **gpt-image $0.16** / **kling-image $0.20** / **kling-multiview $0.25** / grok / nano-banana-pro), `aspect`, `resolution` (nano-banana-3 & kling up to 8k), `outputFormat` | — |
 | `product_photoshoot` | 12cr/run | `images[]` (public URLs), `prompt` | — |
 | `generate_music` | bgm 15cr / lyria-pro 25cr flat; elevenlabs **230cr/started-minute** | `prompt`, `engine` (bgm / lyria-pro / elevenlabs long-form), `durationSec`, `instrumental`, `costConfirmed` | 🔴 cost gate only on elevenlabs (billed per started minute, upstream $0.75/min) |
 | `generate_sfx` | 1 cr/second (cap 30s) | `prompt`, `durationSec`, `loop` | — |
@@ -215,7 +215,7 @@ Source: `config/pricing.json`. $0.01 = 1 credit. 100 free on signup, never expir
 | `draft_480p` | 10 | $0.02 | cheap preview, 5 stills + TTS |
 | `finish_720p` | 50 | $0.06 | 720p clean film with Ken Burns motion, subtitles burned |
 | `motion_shot_5s` | 150 | $0.509 | one 5s real video shot (Seedance 2.5 Flash turbo) |
-| `generate_image` | 7–42 | $0.02–$0.14 | Seedream 5.5 (7cr cheapest) / Nano Banana 2.1 (12cr) / Recraft / FLUX 3 (15cr) / GPT Image 2.6 (16cr) / Kling Image (20cr) / Kling Multiview ×4 (25cr) / Grok (24cr) / NB Pro (42cr) |
+| `generate_image` | 7–42 | $0.02–$0.14 | Seedream 5.5 (7cr cheapest) / Nano Banana 2.1 (12cr) / Nano Banana 3 (15cr, newest, 8K) / Recraft / FLUX 3 (15cr) / GPT Image 2.6 (16cr) / Kling Image (20cr) / Kling Multiview ×4 (25cr) / Grok (24cr) / NB Pro (42cr) |
 | `edit_image` seedream / kontext / nbpro | 10 / 24 / 42 | $0.028 / $0.08 / $0.14 | instruction-based image editing |
 | `generate_music` | 15 / 25 / **230 cr per started minute** | $0.045 / $0.08 / $0.75 per min | BGM Mureka v7.6 (15cr) / Lyria 3 Pro (25cr) / ElevenLabs long-form (230cr/started-min, cost gate) |
 | `generate_sfx` | **1 cr / second** (cap 30s) | $0.002/s | ElevenLabs SFX |

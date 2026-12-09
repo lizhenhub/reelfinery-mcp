@@ -21,11 +21,12 @@
 - Real-tested 2026-11-27: ~40s, 591KB JPEG, $0.04 upstream.
 
 
-## Model matrix (D-batch 2026-11-27, 9 models)
+## Model matrix (updated 2026-12-09, 10 models)
 | model | USD | notes |
 |---|---|---|
 | seedream | 0.07 | Seedream 5.5 — CHEAPEST, transparent bg, 1k–3k |
 | nano-banana-2.1 | 0.12 | default, Google |
+| nano-banana-3 | 0.15 | Nano Banana 3 — NEWEST, object-level edits, layers/transparent bg, up to 8k |
 | recraft | 0.12 | brand illustration, 18 styles |
 | flux3 | 0.15 | FLUX 3, 14 ratios, up to 4k |
 | gpt-image | 0.16 | GPT Image 2.6 (OpenAI) |
@@ -33,7 +34,7 @@
 | kling-multiview | 0.25 | 4 consistent views in one run (product/character turnaround) |
 | grok | 0.24 | Grok Imagine Image v2.0 |
 | nano-banana-pro | 0.42 | highest quality, up to 4k |
-edit_image engines: seedream $0.10 / gptimage $0.20 (GPT Image 2.6, supports mask_image) / kontext $0.24 / nbpro $0.42.
+edit_image engines: seedream $0.10 / gptimage $0.20 (GPT Image 2.6, supports mask_image) / kontext $0.24 / nbpro $0.42 / nb3 $0.15 (Nano Banana 3, newest, object-level edits, up to 8k).
 ---
 
 **Official reference**: image models &amp; real per-image prices — https://reelfinery.com/models/
