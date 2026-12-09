@@ -9,7 +9,7 @@ Voiceover is produced **as part of `create_video_job`** (stage ③): the engine 
 ## Do this
 1. Ask for the script (or write it yourself for free if they give a topic).
 2. For multi-voice or a specific voice: use `clone_voice` (consent gate) to make a saved voice from the speaker's sample, then reference it. Default pipeline uses one configured ElevenLabs v4 voice.
-3. Quote `revoice_language` = 20 credits per language if re-voicing.
+3. For another language, quote `dub_video` (5 cr/s) or `generate_speech` (15 cr/1k chars) + `lipsync_video` (16 cr/s). There is no `revoice_language` tool.
 4. Produce via `create_video_job` with the script filled in, and deliver the MP4 (audio is muxed in).
 
 ## Voice quality

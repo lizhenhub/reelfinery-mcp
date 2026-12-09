@@ -5,7 +5,7 @@
 
 ## Steps — three approval gates
 1. **Write script (free)** — 4–6 scenes, hook first. Show it. **STOP. Wait for approval.**
-2. **Show the shot list + visual descriptions (free)** — tell them which shots will be real video (65cr) vs still-cam (50cr film). **STOP. Wait for approval.**
+2. **Show the shot list + visual descriptions (free)** — tell them which shots will be real video (150cr, Seedance 2.5 Flash) vs still-cam (50cr film). **STOP. Wait for approval.**
 3. **Per-shot generation** — for each shot, state its credit cost, then produce. On long films, **pause after each shot** if the user asked to approve every shot. Do not batch all shots silently.
 4. **Final assembly** — subtitles burned, MP4 delivered. Report total credits used.
 
