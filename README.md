@@ -61,13 +61,27 @@ Per-client step-by-step guides are in [`clients/`](clients/). Agent-readable ins
 
 ## Install as an Agent Skill (one command, 75+ agents)
 
-Beyond the raw tools, this repo ships a full **director skill** (`SKILL.md` + 18 scene references): it teaches your agent the whole production workflow — scene routing across 35 use cases, free script/storyboard planning, quote-first cost approval via `estimate_generation`, consent gates on likeness features, and per-scene playbooks (Reels, UGC ads, films, dubbing, avatars, 3D and more).
+Beyond the raw tools, this repo ships **11 installable skills**: the full `reelfinery` director skill (`SKILL.md` + 18 scene references) plus ten focused skills for specific jobs. Every skill teaches the same guardrails — free script/storyboard planning, quote-first approval via `estimate_generation`, consent gates on likeness features, and delivery of a finished file URL.
 
 ```bash
 npx skills add lizhenhub/reelfinery-mcp
 ```
 
-Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI and 70+ more agents via the [skills CLI](https://github.com/vercel-labs/skills). Choose `reelfinery` when prompted. After install, just tell your agent what you want — "make a 30s UGC ad for this product" — and the skill drives the rest.
+| Skill | Use it for |
+|---|---|
+| `reelfinery` | Full 59-tool catalog and scene router |
+| `reelfinery-video` | Generate, extend, edit and upscale video |
+| `reelfinery-product-ad` | Product photos → finished ad video |
+| `reelfinery-ugc-reels` | Reels, TikToks, Shorts and UGC-style clips |
+| `reelfinery-film` | Multi-shot films and character consistency |
+| `reelfinery-voiceover` | Voice catalog, preview, TTS and cloning |
+| `reelfinery-dubbing` | Dubbing, lip-sync and transcription |
+| `reelfinery-image-edit` | Image generation and instruction editing |
+| `reelfinery-avatar` | Talking avatars and presenters |
+| `reelfinery-music-sfx` | Music beds, songs, SFX and stem isolation |
+| `reelfinery-3d` | Text/image to GLB, rig, texture and animate |
+
+Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI and 70+ more agents via the [skills CLI](https://github.com/vercel-labs/skills). After install, pick the skill that matches the job, then tell your agent what you want — "make a 30s UGC ad for this product" — and the skill drives the rest.
 
 ## Install as a Claude Code plugin (marketplace)
 
