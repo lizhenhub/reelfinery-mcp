@@ -64,4 +64,4 @@ Use real numbers from `estimate_generation` only.
 - `reelfinery-video` for motion-only work.
 - `reelfinery-avatar` for a talking presenter.
 - `reelfinery-voiceover` for voice selection.
-- Main `reelfinery` skill for the complete 59-tool catalog.
+- Main `reelfinery` skill for the complete 61-tool catalog.

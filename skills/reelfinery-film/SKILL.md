@@ -62,4 +62,4 @@ Use only figures returned by `estimate_generation`.
 - `reelfinery-video` for single shots and editing.
 - `reelfinery-voiceover` for narration voice choice.
 - `reelfinery-product-ad` for brand spots.
-- Main `reelfinery` skill for all 59 tools.
+- Main `reelfinery` skill for all 61 tools.

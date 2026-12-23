@@ -6,7 +6,7 @@
 [![Listed on mcp.so](https://img.shields.io/badge/listed%20on-mcp.so-blue)](https://mcp.so/servers/reelfinery)
 [![Wellknown status](https://wellknown.network/agents/reelfinery/badge.svg)](https://wellknown.network/agents/reelfinery)
 
-**Reelfinery** is a hosted [Model Context Protocol](https://modelcontextprotocol.io) server that gives any MCP client **59 production AI media tools** — video, images, voice, music, talking avatars, recurring characters and 3D — through one remote endpoint:
+**Reelfinery** is a hosted [Model Context Protocol](https://modelcontextprotocol.io) server that gives any MCP client **61 production AI media tools** — video, images, voice, music, talking avatars, recurring characters and 3D — through one remote endpoint:
 
 ```
 https://reelfinery.com/mcp
@@ -20,7 +20,7 @@ There is nothing to clone, build or host. Point your client at the URL, authenti
 - **Remote MCP endpoint:** [https://reelfinery.com/mcp](https://reelfinery.com/mcp)
 - **Pricing (computed per-tool):** [https://reelfinery.com/pricing/](https://reelfinery.com/pricing/)
 - **Docs & client guides:** [https://reelfinery.com/docs/](https://reelfinery.com/docs/)
-- **All 59 tools with models & prices:** [https://reelfinery.com/models/](https://reelfinery.com/models/)
+- **All 61 tools with models & prices:** [https://reelfinery.com/models/](https://reelfinery.com/models/)
 - **GitHub repo:** [https://github.com/lizhenhub/reelfinery-mcp](https://github.com/lizhenhub/reelfinery-mcp)
 
 | Category | What you get |
@@ -75,7 +75,7 @@ npx skills add lizhenhub/reelfinery-mcp@reelfinery-product-ad
 
 | Skill | Use it for |
 |---|---|
-| `reelfinery` | Full 59-tool catalog and scene router |
+| `reelfinery` | Full 61-tool catalog and scene router |
 | `reelfinery-video` | Generate, extend, edit and upscale video |
 | `reelfinery-product-ad` | Product photos → finished ad video |
 | `reelfinery-ugc-reels` | Reels, TikToks, Shorts and UGC-style clips |
@@ -123,7 +123,7 @@ Tools return finished files as URLs — MP4 video, PNG images, WAV audio, GLB 3D
 ## Documentation
 
 - **Full docs & connection guides:** [reelfinery.com/docs](https://reelfinery.com/docs/)
-- **All 59 tools with models and per-unit prices:** [reelfinery.com/models](https://reelfinery.com/models/) · [pricing.md](https://reelfinery.com/pricing.md) (machine-readable)
+- **All 61 tools with models and per-unit prices:** [reelfinery.com/models](https://reelfinery.com/models/) · [pricing.md](https://reelfinery.com/pricing.md) (machine-readable)
 - **Claude Code plugin** with a 35-scene director skill (scripts for free, quotes before spending): [`lizhenhub/reelfinery-marketplace`](https://github.com/lizhenhub/reelfinery-marketplace) — `/plugin marketplace add lizhenhub/reelfinery-marketplace`
 - **Registry entry:** listed in the official MCP Registry as `com.reelfinery/reelfinery` ([server.json](server.json))
 - **Glama connector page:** [glama.ai/mcp/connectors/com.reelfinery/reelfinery](https://glama.ai/mcp/connectors/com.reelfinery/reelfinery)
