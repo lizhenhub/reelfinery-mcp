@@ -61,10 +61,16 @@ Per-client step-by-step guides are in [`clients/`](clients/). Agent-readable ins
 
 ## Install as an Agent Skill (one command, 75+ agents)
 
-Beyond the raw tools, this repo ships **11 installable skills**: the full `reelfinery` director skill (`SKILL.md` + 18 scene references) plus ten focused skills for specific jobs. Every skill teaches the same guardrails — free script/storyboard planning, quote-first approval via `estimate_generation`, consent gates on likeness features, and delivery of a finished file URL.
+Beyond the raw tools, this repo ships **11 installable skills**: the full `reelfinery` director skill (`SKILL.md` + 19 scene references) plus ten focused skills for specific jobs. Every skill teaches the same guardrails — free script/storyboard planning, quote-first approval via `estimate_generation`, consent gates on likeness features, and delivery of a finished file URL.
 
 ```bash
 npx skills add lizhenhub/reelfinery-mcp
+```
+
+Install just one focused skill instead (each counts and updates separately):
+
+```bash
+npx skills add lizhenhub/reelfinery-mcp@reelfinery-product-ad
 ```
 
 | Skill | Use it for |
