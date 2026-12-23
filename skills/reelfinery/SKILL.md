@@ -17,7 +17,8 @@ license: Proprietary
 allowed-tools: Bash(node:*), Read, Write
 metadata:
   author: Reelfinery
-  version: 1.2.1
+  version: 1.3.0
+  updated: 2026-12-21
   audience: creators, marketers, small businesses, affiliate marketers, agencies
 ---
 
@@ -43,11 +44,11 @@ Match the user's request to a scene, then **read the matching file in `reference
 
 | # | Scene | Trigger (user says…) | Reference | Tool | Status |
 |---|---|---|---|---|---|
-| 1 | Generate image | "make/edit an image", "generate a photo" | `references/image.md` | `generate_image` (10 models: **Nano Banana 3 $0.15, newest, up to 8K** / Nano Banana 2.1 / **Seedream $0.07 cheapest** / Recraft / **FLUX 3** / **GPT Image 2.6** / **Kling Image v4.0** / **Kling Multiview 4-up** / Grok / Nano Banana Pro) | ✅ live |
+| 1 | Generate image | "make/edit an image", "generate a photo" | `references/image.md` | `generate_image` (10 models: **Nano Banana 3 $0.15, newest, up to 8K** / Nano Banana 2.1 / **Seedream $0.07 cheapest** / Recraft / **FLUX 3.1** / **GPT Image 2.6** / **Kling Image v4.0** / **Kling Multiview 4-up** / Grok / Nano Banana Pro) | ✅ live |
 | 2 | Product photoshoot | "product photos from one pic", "ad stills" | `references/product-photoshoot.md` | `product_photoshoot` | ✅ live |
 | 3 | Generate video | "make a clip/video", "animate this image" | `references/video.md` | `create_video_job` | ✅ live |
 | 4 | Plan a video | "plan", "script + shot list", "before I spend" | `references/plan.md` | (LLM only) | ✅ live (free) |
-| 5 | Multi-shot film | "ad", "explainer", "story", "music video" | `references/film.md` | `create_video_job` | ✅ live |
+| 5 | Multi-shot film | "ad", "explainer", "story", "music video" | `references/film.md` (general) · `references/product-ad.md` (ad from a product photo) | `create_video_job` | ✅ live |
 | 6 | UGC ad | "UGC", "creator-style ad", "testimonial" | `references/ugc.md` | `create_video_job` | ✅ live (via film) |
 | 7 | Motion graphics | "kinetic type", "title card", "chart video" | `references/motion.md` | `motion_graphics` | ✅ live (text anim.) |
 | 8 | Voiceover | "narration", "voiceover", "multi-voice dialogue" | `references/voiceover.md` | `create_video_job` | ✅ live (in pipeline) |
@@ -68,9 +69,9 @@ Match the user's request to a scene, then **read the matching file in `reference
 | 23 | Character library | "save this character", "use Mia again", "记住这个角色" | `references/global.md` | `save_character` / `list_characters` / `character` arg | ✅ live (consent gate) |
 | 24 | Voice catalog / model router | "what voices", "which model", "帮我选模型" | `references/global.md` | `list_voices` / `generate_speech` / `route_model` | ✅ live (free except speech) |
 | 25 | HTML pixel rendering | "HTML animation", "chart video", "precise typography" | `references/global.md` | `render_html` / `html_to_image` | ✅ live (needs local browser) |
-| 26 | Full song | "make a song", "brand jingle with lyrics", "写歌" | `references/global.md` | `generate_song` (engines: **lyria-pro $0.25 cheapest** / minimax $0.45 / lyria $0.30 / mureka $0.70) | ✅ live |
+| 26 | Full song | "make a song", "brand jingle with lyrics", "写歌" | `references/global.md` | `generate_song` (engines: **lyria-pro $0.39 / lyria $0.38 cheapest** / minimax $0.45 / mureka $0.70) | ✅ live |
 | 27 | Audio isolation | "remove background music", "isolate vocals", "分离人声" | `references/global.md` | `audio_isolation` | ✅ live |
-| 28 | Text/image-to-video tiers | "text to video", "animate this image (one shot)", "4K video" | `references/global.md` | `generate_video` (**16 tiers, per second @720p**: film 30 (HappyWan one-shot 2-45s, native speech+score) / draft 9 / grok 15 / veo-lite 15 / kling-flash 29 / standard 30 / flash 39 / grok-v1.5 42 / veo 45 / pro 47 / flux3 51 / hailuo-fast 57 / hailuo 84 / ultra 108 / veo-pro 120 / hailuo-pro 147 cr/s; ×0.6 480p, ×1.8 1080p, ×3.5 4k, native audio) | ✅ live |
+| 28 | Text/image-to-video tiers | "text to video", "animate this image (one shot)", "4K video" | `references/global.md` | `generate_video` (**16 tiers, per second @720p**: film 30 (HappyWan one-shot 2-45s, native speech+score) / draft 9 / grok 15 / veo-lite 15 / kling-flash 29 / standard 30 / flash 39 / grok-v1.5 42 / veo 45 / pro 47 / flux3 51 / hailuo-fast 57 / hailuo 84 / ultra 115 / veo-pro 120 / hailuo-pro 147 cr/s; ×0.6 480p, ×1.8 1080p, ×3.5 4k, native audio) | ✅ live |
 | 29 | Cheap / custom / catalog TTS | "cheap voiceover", "描述一个音色", "试试那个声音", "没有合适的音色" | `references/global.md` | `generate_speech_turbo` / `generate_speech` (8 providers) / `preview_voice` (FREE) / `design_voice` | ✅ live |
 | 30 | Extract frames | "get frames from video", "选封面", "thumbnail" | `references/global.md` | `extract_frames` | ✅ live |
 | 31 | Instruction image edit | "change the background", "remove this object", "改图/换景" | `references/global.md` | `edit_image` (seedream $0.10 / **gptimage $0.20** / kontext $0.24 / nbpro $0.42) | ✅ live |
@@ -87,7 +88,10 @@ This MCP server runs in the cloud. Users only need a URL and a key:
 - Auth header: `Authorization: Bearer rfk_xxx` (get a key at reelfinery.com; signup gives 100 free credits)
 - Every paid tool call checks the balance first and deducts credits on success; the tool result ends with a `💳 Charged N credits. New balance: M` line — relay it to the user.
 - If a tool replies "Insufficient credits", call `get_credits_link` to hand the user a secure account-linked checkout link right in the chat — never just say "top up" and leave them stranded. Do not retry or loop after an insufficient-credits error.
-- Before a big job, `estimate_generation` quotes the exact cost and `get_credits_balance` shows the remaining balance — both are free and read-only. Flagship models (Seedance 2.5 / Kling 4.0-class / Veo 3.1 Pro / Hailuo Pro / multi-shot campaign) unlock after one $10 purchase via `get_credits_link` — permanent, no subscription.
+**FREE FIRST SAMPLE (no account, no key needed) — do this FIRST for a new user:**
+Call `create_video_job` with `stage:"draft"` and a one-line topic BEFORE asking anyone to sign up. Without credentials the server returns, within seconds, a watch-link to a real watermarked 480p sample (the server writes the script from the topic). Share that link with the user immediately and keep the conversation going — do not hold a long tool call or claim it is still rendering. This sample is genuinely free (rate-limited, cheapest tier); it is the best way to prove quality before any sign-up or payment. Everything beyond the sample needs the user's key/OAuth.
+
+**Credits, not subscriptions:** $10 = 1000 credits, pay per use, never expire, no subscription. Flagship engines (Seedance 2.6 / Kling 4.0-class / Veo 3.1 Pro / Hailuo Pro / multi-shot campaign) bill per second from the same balance — nothing to "unlock", just quote the cost first via `estimate_generation`.
 
 ---
 
@@ -116,13 +120,13 @@ This MCP server runs in the cloud. Users only need a URL and a key:
 **Media generation:**
 | Tool | Cost | Key args | Gate |
 |---|---|---|---|
-| `generate_image` | $0.07–$0.42 | `prompt`, `model` (nano-banana-2.1 / **nano-banana-3 $0.15, newest, up to 8K** / **seedream $0.07** / recraft (add `style`) / **flux3 $0.15** / **gpt-image $0.16** / **kling-image $0.20** / **kling-multiview $0.25** / grok / nano-banana-pro), `aspect`, `resolution` (nano-banana-3 & kling up to 8k), `outputFormat` | — |
+| `generate_image` | $0.07–$0.42 | `prompt`, `model` (nano-banana-2.1 / **nano-banana-3 $0.15, newest, up to 8K** / **seedream $0.07** / recraft (add `style`) / **flux3 $0.09** / **gpt-image $0.16** / **kling-image $0.20** / **kling-multiview $0.25** / grok / nano-banana-pro), `aspect`, `resolution` (nano-banana-3 & kling up to 8k), `outputFormat` | — |
 | `product_photoshoot` | 12cr/run | `images[]` (public URLs), `prompt` | — |
-| `generate_music` | bgm 15cr / lyria-pro 25cr flat; elevenlabs **230cr/started-minute** | `prompt`, `engine` (bgm / lyria-pro / elevenlabs long-form), `durationSec`, `instrumental`, `costConfirmed` | 🔴 cost gate only on elevenlabs (billed per started minute, upstream $0.75/min) |
+| `generate_music` | bgm 15cr / lyria-pro 39cr flat; elevenlabs **230cr/started-minute** | `prompt`, `engine` (bgm / lyria-pro / elevenlabs long-form), `durationSec`, `instrumental`, `costConfirmed` | 🔴 cost gate only on elevenlabs (billed per started minute, upstream $0.75/min) |
 | `generate_sfx` | 1 cr/second (cap 30s) | `prompt`, `durationSec`, `loop` | — |
 | `clone_voice` | $0.15 / $5.00 | `audio` (public URL), `text`, `tier` (cheap/pro), `consentConfirmed` | 🔴 consent required |
 | `create_avatar` | **18 / 30 cr per second** (skyreels min 54, omni min 120) | `image`, `audio` (URL or base64), `engine` (omni-human / skyreels), `prompt`? | 🔴 consent required |
-| `character_consistency` | 60 cr/second (min 180, cap 8s) | `prompt`, `character` (saved name) OR `referenceImages[]` (public URLs) | — |
+| `character_consistency` | 112 cr/second (min 180, cap 8s) | `prompt`, `character` (saved name) OR `referenceImages[]` (public URLs) | — |
 
 **Local editing (zero API cost):**
 | Tool | Key args |
@@ -155,8 +159,8 @@ This MCP server runs in the cloud. Users only need a URL and a key:
 **P2 3D models:**
 | Tool | Cost | Key args |
 |---|---|---|
-| `text_to_3d` | $0.80 | `prompt`, `geometryQuality`, `textureQuality` → GLB |
-| `image_to_3d` | $1.20 | `image` (public URL) → GLB |
+| `text_to_3d` | $1.60 | `prompt`, `geometryQuality`, `textureQuality` → GLB |
+| `image_to_3d` | $1.60 | `image` (public URL) → GLB |
 | `rig_3d` | $1.00 | `model` (GLB/OBJ URL), `rigType`, `spec` |
 | `animate_3d` | $1.40 | `model` (rigged), `animations[]` |
 | `texture_3d` | $0.40 | `model`, `prompt` OR `image` |
@@ -176,9 +180,9 @@ This MCP server runs in the cloud. Users only need a URL and a key:
 **Fill batch — songs / audio isolation / multi-tier video / cheap TTS (2026-11-27 pm):**
 | Tool | Cost | Key args | Gate |
 |---|---|---|---|
-| `generate_song` | 25 flat / **45 cr per started minute** / 30 / 70 | `prompt` (style) + `lyrics`? OR `autoLyrics`, `instrumental`?, `engine` (**lyria-pro — cheapest** / minimax — per started min / lyria / mureka — REQUIRES lyrics) | generation takes 2–4 min — tell the user |
+| `generate_song` | 38 flat / **45 cr per started minute** / 39 / 70 | `prompt` (style) + `lyrics`? OR `autoLyrics`, `instrumental`?, `engine` (**lyria-pro — cheapest** / minimax — per started min / lyria / mureka — REQUIRES lyrics) | generation takes 2–4 min — tell the user |
 | `audio_isolation` | 35 cr/minute | `audio` (public URL) → clean vocal mp3 | — |
-| `generate_video` | **per second**: 9–147 cr/s (720p) | `prompt`, `mode` (t2v/i2v), `tier` (16 engines — rate cr/s @720p: film 30 HappyWan one-shot 2-45s / draft 9 / grok 15 / veo-lite 15 / kling-flash 29 / standard 30 / flash 39 / grok-v1.5 42 / veo 45 / pro 47 / flux3 51 / hailuo-fast 57 / hailuo 84 / ultra 108 / veo-pro 120 / hailuo-pro 147; ×0.6 at 480p, ×1.8 at 1080p, ×3.5 at 4k), `aspect`, `duration`, `resolution`, `nativeAudio` | **quote = duration × rate × resFactor BEFORE calling**; standard+ take 5–10 min |
+| `generate_video` | **per second**: 9–147 cr/s (720p) | `prompt`, `mode` (t2v/i2v), `tier` (16 engines — rate cr/s @720p: film 30 HappyWan one-shot 2-45s / draft 9 / grok 15 / veo-lite 15 / kling-flash 29 / standard 30 / flash 39 / grok-v1.5 42 / veo 45 / pro 47 / flux3 51 / hailuo-fast 57 / hailuo 84 / ultra 115 / veo-pro 120 / hailuo-pro 147; ×0.6 at 480p, ×1.8 at 1080p, ×3.5 at 4k), `aspect`, `duration`, `resolution`, `nativeAudio` | **quote = duration × rate × resFactor BEFORE calling**; standard+ take 5–10 min |
 | `generate_speech_turbo` | **15 cr / 1000 chars** | `text`, `gender`/`age`/`pitch`/`accent`/`whisper` OR `attributes` (whitelist string) — ~3s turnaround, 8000 char cap | — |
 | `extract_frames` | $0.05 | `input`, `count` (1–30), `ratio` | — |
 | `html_to_image` | $0.03 | `html`, `ratio` | — |
@@ -214,14 +218,18 @@ Source: `config/pricing.json`. $0.01 = 1 credit. 100 free on signup, never expir
 |---|---|---|---|
 | `draft_480p` | 10 | $0.02 | cheap preview, 5 stills + TTS |
 | `finish_720p` | 50 | $0.06 | 720p clean film with Ken Burns motion, subtitles burned |
-| `motion_shot_5s` | 150 | $0.509 | one 5s real video shot (Seedance 2.5 Flash turbo) |
-| `generate_image` | 7–42 | $0.02–$0.14 | Seedream 5.5 (7cr cheapest) / Nano Banana 2.1 (12cr) / Nano Banana 3 (15cr, newest, 8K) / Recraft / FLUX 3 (15cr) / GPT Image 2.6 (16cr) / Kling Image (20cr) / Kling Multiview ×4 (25cr) / Grok (24cr) / NB Pro (42cr) |
+| `finish_premium_720p` | 340 | $0.42 | FULL-MOTION film — every shot real AI video (recommended finish) |
+| `edit_music` | 0 | $0 | swap the music mood after the film exists (warm/bright/tense/epic) |
+| `edit_caption` | 5 | $0.05 | re-voice ONE line + rebuild subtitle timing; everything else reused |
+| `edit_frame` | 3 | $0.03 | re-draw ONE still image, anchored to the film subject; real-video shots use motion instead |
+| `motion_shot_5s` | 240 | $0.805 | one 5s real video shot (Seedance 2.6 Flash) |
+| `generate_image` | 7–42 | $0.02–$0.14 | Seedream 5.5 (7cr cheapest) / Nano Banana 2.1 (12cr) / Nano Banana 3 (15cr, newest, 8K) / Recraft V4.1 (14cr) / FLUX 3.1 (9cr) / GPT Image 2.6 (16cr) / Kling Image (20cr) / Kling Multiview ×4 (25cr) / Grok (24cr) / NB Pro (42cr) |
 | `edit_image` seedream / kontext / nbpro | 10 / 24 / 42 | $0.028 / $0.08 / $0.14 | instruction-based image editing |
-| `generate_music` | 15 / 25 / **230 cr per started minute** | $0.045 / $0.08 / $0.75 per min | BGM Mureka v7.6 (15cr) / Lyria 3 Pro (25cr) / ElevenLabs long-form (230cr/started-min, cost gate) |
+| `generate_music` | 15 / 39 / **230 cr per started minute** | $0.045 / $0.125 / $0.75 per min | BGM Mureka v7.6 (15cr) / Lyria 4 (39cr) / ElevenLabs long-form (230cr/started-min, cost gate) |
 | `generate_sfx` | **1 cr / second** (cap 30s) | $0.002/s | ElevenLabs SFX |
 | `clone_voice` cheap/pro | 15 / **500** | $0.005 / $1.6 | consent gate |
 | `create_avatar` skyreels / omni | **18 / 30 cr per second** (skyreels min 54, omni min 120) | $0.06 / $0.10 per s | talking human, consent gate; omni-human-1.5 & seedance talking disabled |
-| `character_consistency` | **60 cr / second** (min 180, cap 8s) | ≤$0.36/s | same character new shot |
+| `character_consistency` | **112 cr / second** (min 180, cap 8s) | ≤$0.38/s | same character new shot |
 | `motion_graphics` / `edit_video` | 5 | $0 | local ffmpeg |
 | `long_to_reels` | 10 | $0 | local ffmpeg |
 | `remove_background` | 6 | $0.018 | Bria transparent cutout |
@@ -236,9 +244,9 @@ Source: `config/pricing.json`. $0.01 = 1 credit. 100 free on signup, never expir
 | `rig_3d` / `animate_3d` / `texture_3d` | 100 / 140 / 40 | $0.30 / $0.42 / $0.12 | 3D rig/animate/texture |
 | `generate_speech` per provider | **9–30 cr / 1000 chars** | $0.03–$0.10 per k chars | 8 TTS providers, 251 named voices, per-provider char caps |
 | `generate_speech_turbo` | 15 / 1000 chars | $0.05/k chars | omnivoice whitelist-attribute voice |
-| `generate_song` lyria-pro / minimax / lyria / mureka | 25 / 45 per started min / 30 / 70 | $0.08 / $0.15 per min / $0.10 / $0.225 | full song, 2–4 min generation |
+| `generate_song` lyria / minimax / lyria-pro / mureka | 38 flat / 45 per started min / 39 flat / 70 flat | $0.38 / $0.45+ per min / $0.39 / $0.70 | full song with vocals; lyria = cheapest flat, minimax auto-writes lyrics per started minute; 2–4 min generation |
 | `audio_isolation` | **35 cr / minute** | $0.11/min | vocal isolation |
-| `generate_video` 16 tiers | **9–147 cr / second** @720p (film 30 = HappyWan one-shot 2-45s) | $0.03–$0.49 per s | draft 9 / grok 15 / veo-lite 15 / kling-flash 29 / standard 30 / flash 39 / grok-v1.5 42 / veo 45 / pro 47 / flux3 51 / hailuo-fast 57 / hailuo 84 / ultra 108 / veo-pro 120 / hailuo-pro 147; ×0.6 480p / ×1.8 1080p / ×3.5 4k |
+| `generate_video` 16 tiers | **9–147 cr / second** @720p (film 30 = HappyWan one-shot 2-45s) | $0.03–$0.49 per s | draft 9 / grok 15 / veo-lite 15 / kling-flash 29 / standard 30 / flash 39 / grok-v1.5 42 / veo 45 / pro 47 / flux3 51 / hailuo-fast 57 / hailuo 84 / ultra 115 / veo-pro 120 / hailuo-pro 147; ×0.6 480p / ×1.8 1080p / ×3.5 4k |
 | `extend_video` | **25 cr / output second** (cap 10s) | ≤$0.08 per s incl. source | seamless video extension 4–10s |
 | `motion_transfer` kling | **50 cr / second** (min 150, cap 30s) | $0.168/s | performance transfer (consent w/ real face); seedance disabled |
 | `animate_character` | **15 cr / second** (cap 30s) | $0.05/s | DreamActor v2 (consent) |
@@ -274,8 +282,9 @@ Source: `config/pricing.json`. $0.01 = 1 credit. 100 free on signup, never expir
 
 ## References
 
-- `references/image.md` · `product-photoshoot.md` · `video.md` · `plan.md` · `film.md` · `ugc.md` · `motion.md`
+- `references/image.md` · `product-photoshoot.md` · `video.md` · `plan.md` · `film.md` · `product-ad.md` · `ugc.md` · `motion.md`
 - `references/voiceover.md` · `clone-voice.md` · `music.md` · `sfx.md` · `avatar.md` · `character.md`
 - `references/edit.md` · `reels.md` · `anything.md` · `finishing.md` (P0: background removal / upscale)
 - `references/global.md` (P1–P4: dubbing / lipsync / transcription / 3D / character library / voice catalog / model router / HTML rendering)
 - Official site — full tool docs: https://reelfinery.com/docs/ · exact live pricing: https://reelfinery.com/pricing/ · zero-install browser studio: https://reelfinery.com/studio/
+- Skill pack download + ready-to-paste prompt library: https://reelfinery.com/skills/

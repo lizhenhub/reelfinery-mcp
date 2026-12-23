@@ -12,7 +12,7 @@
    - **Logline** — one sentence.
    - **Script** — 4–6 scenes for ~30s. Each scene: one spoken line ≤18 words + one visual description. Hook first, payoff last.
    - **Shot list** — table: # | spoken line | visual | suggested shot type (still-cam / real video).
-   - **Cost estimate** — from SKILL.md §3: e.g. 5 stills + finish_720p = 50 credits; add 65 per real-video shot.
+   - **Cost estimate** — from SKILL.md §3: e.g. 5 stills + finish_720p = 50 credits; full-motion finish_premium_720p = 340 credits; one premium single-shot upgrade motion_shot_5s = 240 credits.
 3. End with: "Approve this and I'll produce the MP4 (~XX credits). Want changes first?"
 
 ## Approval continues into production

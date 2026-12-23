@@ -6,7 +6,7 @@
 ## Live tool — character_consistency
 Seedance reference-to-video. Params: `prompt`, `character` (saved name from the character library — recommended) OR `referenceImages[]` (public HTTPS URLs), `aspect`, `duration`.
 
-- Cost: **60 credits per second (min 180cr, cap 8s)** — upstream ≤$0.36/s, ~67% margin. A default 5s shot ≈ 300cr ($3.00).
+- Cost: **112 credits per second (min 180cr, cap 8s)** — upstream ≤$0.38/s, ~66% margin. A default 5s shot ≈ 560cr ($5.60).
 - How it works: pass the SAME reference image(s) each time → the model keeps the face/outfit consistent across shots. This is the technical core of CreativeClaw's "Character" feature.
 
 ## Do this

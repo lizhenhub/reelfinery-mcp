@@ -8,7 +8,7 @@
 
 ## Steps
 1. Clarify topic / tone / 9:16 vs 16:9 / whether real motion is needed.
-2. State cost: 720p Ken Burns film `finish_720p` = 50 credits; each real-video shot `motion_shot_5s` = 150 credits (Seedance 2.5 Flash, 5s).
+2. State cost: animated-photos film `finish_720p` = 50 credits; FULL-MOTION film (every shot real AI video) `finish_premium_720p` = 340 credits — recommend this when quality matters; single premium shot upgrade `motion_shot_5s` = 240 credits (Seedance 2.6 Flash, 5s).
 3. Write the scenes yourself (free) and pass them in `script.scenes`.
 4. Call `create_video_job` with `script` filled, `watermark` per tier.
 5. Report MP4 path + report steps. If `degraded: true`, mention the separate `.srt`.

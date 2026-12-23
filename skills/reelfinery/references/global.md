@@ -23,8 +23,8 @@ Read this file when the user's request matches scenes 19–35 in SKILL.md §1. A
 
 ## 3D models (scene 22)
 
-- **`text_to_3d`** ($0.80, real: $0.24) — `prompt` (shape/material/style/scale) → textured GLB with PBR. Verified: 168s → 41.8MB glb.
-- **`image_to_3d`** ($1.20, real: $0.36) — one `image` URL (clean background) → GLB.
+- **`text_to_3d`** ($1.60, real: $0.48) — `prompt` (shape/material/style/scale) → textured GLB with PBR. Verified: 168s → 41.8MB glb.
+- **`image_to_3d`** ($1.60, real: $0.48) — one `image` URL (clean background) → GLB.
 - **`rig_3d`** ($1.00, real: $0.30) — rig a GLB/GLTF/FBX/OBJ/STL URL → animatable GLB. `rigType` biped/quadruped/auto, `spec` tripo/mixamo/unreal…
 - **`animate_3d`** ($1.40, real: $0.42) — rigged `model` + `animations[]` (e.g. ["walk","run"]) → animated GLB.
 - **`texture_3d`** ($0.40, real: $0.12) — untextured `model` + `prompt` OR `image` → PBR GLB.
@@ -57,7 +57,7 @@ This is the competitor's strongest moat — save a character once (face + outfit
 
 ## Full songs (scene 26) — 2026-11-27 pm
 
-- **`generate_song`** (**lyria-pro 25cr — cheapest** / lyria 30cr / minimax 45cr per started minute / mureka 70cr) — three modes: style prompt + `autoLyrics:true` (AI writes lyrics and sings), your own `lyrics` (sings them), or `instrumental:true` (no vocals). `engine:'mureka'` REQUIRES your own lyrics and supports `gender`. `engine:'lyria'` = Google Lyria 3.5 (the competitor's default music model) — pass style + lyrics/time hints in `prompt`. Verified: lyria → 1.4MB wav in 28s; minimax auto-lyrics pop song → 7.7MB mp3 in 205s.
+- **`generate_song`** (**lyria 38cr — cheapest named tier** / lyria-pro 39cr / minimax 45cr per started minute / mureka 70cr) — three modes: style prompt + `autoLyrics:true` (AI writes lyrics and sings), your own `lyrics` (sings them), or `instrumental:true` (no vocals). `engine:'mureka'` REQUIRES your own lyrics and supports `gender`. `engine:'lyria'` = Google Lyria 4 (the competitor's default music model) — pass style + lyrics/time hints in `prompt`. Verified: lyria → 1.4MB wav in 28s; minimax auto-lyrics pop song → 7.7MB mp3 in 205s.
 - Generation takes **2–4 minutes** — warn the user before starting.
 - Use for: brand theme songs, jingles, outros. For background beds prefer `generate_music` (faster) — for lyrics-led songs use `generate_song`.
 
@@ -69,7 +69,7 @@ This is the competitor's strongest moat — save a character once (face + outfit
 ## Multi-tier text/image-to-video (scene 28)
 
 - **`generate_video`** — one tool, 16 tiers (film 30 = HappyWan one-shot up to 45s with native speech+score, 2-45s, 480p/720p, t2v only). **Per-output-second pricing @720p (×0.6 at 480p, ×1.8 at 1080p, ×3.5 at 4k). Always quote duration × rate × resFactor BEFORE calling.**
-  - Rates (cr/s @720p): draft 9 (LTX-2.3, t2v only, ~20s) / grok 15 / veo-lite 15 / kling-flash 29 / **standard 30 (Wan 3.0, 2–30s, native audio — takes 5–10 min)** / flash 39 (Gemini Omni, 3–10s) / grok-v1.5 42 / veo 45 / pro 47 (Kling v4, 3–30s, up to 4K HDR, `lastImage`) / flux3 51 / hailuo-fast 57 / hailuo 84 / ultra 108 (Seedance 2.5, 4K, reference images/audios/videos) / veo-pro 120 / hailuo-pro 147
+  - Rates (cr/s @720p): draft 9 (LTX-2.3, t2v only, ~20s) / grok 15 / veo-lite 15 / kling-flash 29 / **standard 30 (Wan 3.0, 2–30s, native audio — takes 5–10 min)** / flash 39 (Gemini Omni, 3–10s) / grok-v1.5 42 / veo 45 / pro 47 (Kling v4, 3–30s, up to 4K HDR, `lastImage`) / flux3 51 / hailuo-fast 57 / hailuo 84 / ultra 115 (Seedance 2.6, reference images/audios/videos) / veo-pro 120 / hailuo-pro 147
   - `mode:'i2v'` needs `image` (first frame); `lastImage` only on pro/ultra
 - Real tests: draft → 1MB 5s 720p in 21s; standard → 18.6MB 5s 720p with native audio in 570s; flash 3s → 2.9MB in 35s; pro 5s → 2.7MB; ultra 4s 480p → 1.6MB.
 - **The old `motion_shot_5s`/pipeline path (Seedance v1.5 i2v) remains for pipeline films.** For one-shot premium clips use `generate_video`.

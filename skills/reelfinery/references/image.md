@@ -27,8 +27,8 @@
 | seedream | 0.07 | Seedream 5.5 — CHEAPEST, transparent bg, 1k–3k |
 | nano-banana-2.1 | 0.12 | default, Google |
 | nano-banana-3 | 0.15 | Nano Banana 3 — NEWEST, object-level edits, layers/transparent bg, up to 8k |
-| recraft | 0.12 | brand illustration, 18 styles |
-| flux3 | 0.15 | FLUX 3, 14 ratios, up to 4k |
+| recraft | 0.14 | Recraft V4.1 brand illustration, 18 styles |
+| flux3 | 0.09 | FLUX 3.1 Image, quality 1K, layout + text, 14 ratios |
 | gpt-image | 0.16 | GPT Image 2.6 (OpenAI) |
 | kling-image | 0.20 | Kling Image v4.0, up to 8k |
 | kling-multiview | 0.25 | 4 consistent views in one run (product/character turnaround) |

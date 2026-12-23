@@ -175,7 +175,7 @@
     },
     {
       "name": "generate_image",
-      "description": "Generate a commercial-use image, 10 models: nano-banana-3 (15cr=$0.15, Nano Banana 3, newest, up to 8K) | nano-banana-2.1 (default, 12cr=$0.12, Google) | seedream (7cr=$0.07, Seedream 5.5, cheapest named tier, transparent background supported) | recraft (12cr, brand illustration, 18 styles) | flux3 (15cr, FLUX 3 flagship, 14 aspect ratios up to 4k) | gpt-image (16cr, OpenAI GPT Image 2.6) | kling-image (20cr, Kling Image v4.0 up to 8k) | kling-multiview (25cr, one consistent 4-view set for e-commerce/character design) | grok (24cr) | nano-banana-pro (42cr, up to 4k). Use for storyboard shots, social posts, product scenes; to modify an existing image use edit_image instead. Billed on success only.",
+      "description": "Generate a commercial-use image, 10 models: nano-banana-3 (15cr=$0.15, Nano Banana 3, newest, up to 8K) | nano-banana-2.1 (default, 12cr=$0.12, Google) | seedream (7cr=$0.07, Seedream 5.5, cheapest named tier, transparent background supported) | recraft (14cr, Recraft V4.1 brand illustration, 18 styles) | flux3 (9cr, FLUX 3.1 Image, quality 1K, 14 aspect ratios, layout + text rendering) | gpt-image (16cr, OpenAI GPT Image 2.6) | kling-image (20cr, Kling Image v4.0 up to 8k) | kling-multiview (25cr, one consistent 4-view set for e-commerce/character design) | grok (24cr) | nano-banana-pro (42cr, up to 4k). Use for storyboard shots, social posts, product scenes; to modify an existing image use edit_image instead. Billed on success only.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -253,7 +253,7 @@
     },
     {
       "name": "generate_music",
-      "description": "Generate music, three tiers: bgm=15cr Mureka soundtrack (default, flat price per track) | lyria-pro=25cr Google Lyria 3 Pro full track | elevenlabs=230cr per started minute, Music v2.5 premium long-form (a 30s clip still bills as 1 minute — confirm cost first). Use for instrumental beds and soundtracks; for full songs with vocals and lyrics use generate_song instead. Billed on success only.",
+      "description": "Generate music, three tiers: bgm=15cr Mureka soundtrack (default, flat price per track) | lyria-pro=39cr Google Lyria 4 full track (up to 5 min) | elevenlabs=230cr per started minute, Music v2.5 premium long-form (a 30s clip still bills as 1 minute — confirm cost first). Use for instrumental beds and soundtracks; for full songs with vocals and lyrics use generate_song instead. Billed on success only.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -405,7 +405,7 @@
     },
     {
       "name": "character_consistency",
-      "description": "Character consistency: generate new shots of the same character from its reference stills (Seedance reference-to-video, 60cr/s, up to 8s, minimum 180cr). Use for series and multi-scene stories with one recurring character; for one-off talking avatars use create_avatar. Pass a saved character name to reuse its stills (recommended), or pass referenceImages directly. Billed on success only.",
+      "description": "Character consistency: generate new shots of the same character from its reference stills (Seedance 2.6 reference-to-video, 112cr/s, up to 8s, minimum 336cr). Use for series and multi-scene stories with one recurring character; for one-off talking avatars use create_avatar. Pass a saved character name to reuse its stills (recommended), or pass referenceImages directly. Billed on success only.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -972,7 +972,7 @@
     },
     {
       "name": "text_to_3d",
-      "description": "Generate a textured 3D model from text (Tripo h3.1, 80cr/model): describe shape/material/style → GLB with PBR textures. Use when there is no reference image; with a clean object photo use image_to_3d. Billed on success only.",
+      "description": "Generate a textured 3D model from text (Tripo h3.5, 160cr/model): describe shape/material/style → GLB with PBR textures. Use when there is no reference image; with a clean object photo use image_to_3d. Billed on success only.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -1012,7 +1012,7 @@
     },
     {
       "name": "image_to_3d",
-      "description": "Generate a 3D model from one image (Tripo h3.1, 120cr/model): one clean-background object photo → textured GLB. Use when a reference photo exists; from a text description use text_to_3d. Billed on success only.",
+      "description": "Generate a 3D model from one image (Tripo h3.5, 160cr/model): one clean-background object photo → textured GLB. Use when a reference photo exists; from a text description use text_to_3d. Billed on success only.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -1350,7 +1350,7 @@
     },
     {
       "name": "create_campaign_video",
-      "description": "Finished multi-shot video from one brief: generates real AI video clips (Seedance 2.5 by default, Kling 4.0 optional) with one consistent character across shots, adds voiceover and burned-in captions, and assembles a social-ready MP4. Use when the user wants a complete finished ad/reel/story, not a single clip. Pass script.scenes (2-8) to control every line and shot; optional brand + character reuse saved assets. NOTE: 3-8 minutes for a full campaign; quote first with estimate_generation. Billed on success only — a failed shot is never charged.",
+      "description": "Finished multi-shot video from one brief: generates real AI video clips (Seedance 2.6 by default, Kling 4.0 optional) with one consistent character across shots, adds voiceover and burned-in captions, and assembles a social-ready MP4. Use when the user wants a complete finished ad/reel/story, not a single clip. Pass script.scenes (2-8) to control every line and shot; optional brand + character reuse saved assets. NOTE: 3-8 minutes for a full campaign; quote first with estimate_generation. Billed on success only — a failed shot is never charged.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -1413,17 +1413,18 @@
           },
           "character": {
             "type": "string",
-            "description": "Saved character name — its reference stills keep the same face/outfit across all shots (Seedance 2.5 reference-to-video)"
+            "description": "Saved character name — its reference stills keep the same face/outfit across all shots (Seedance 2.6 reference-to-video)"
           },
           "engine": {
             "type": "string",
             "enum": [
+              "seedance-2.6",
               "seedance-2.5",
               "kling",
               "economy",
               "kling-flash"
             ],
-            "description": "Engine: seedance-2.5 (default, best consistency, $0.36/s upstream) | kling (Kling 4.0 4K/HDR, $0.157/s) | economy (Seedance 2.5 Flash, $0.14/s) | kling-flash (Kling 4.0 Flash, $0.094/s)"
+            "description": "Engine: seedance-2.6 (default, best consistency, $0.38/s upstream, seedance-2.5 accepted as alias) | kling (Kling 4.0 4K/HDR, $0.157/s) | economy (Seedance 2.5 Flash, $0.14/s) | kling-flash (Kling 4.0 Flash, $0.094/s)"
           },
           "shots": {
             "type": "integer",
@@ -1727,7 +1728,7 @@
     },
     {
       "name": "generate_song",
-      "description": "Generate a full song (from 25cr per song, ~2-4 minutes; Lyria Pro 25 / Lyria 30 / MiniMax 45cr per started minute / Mureka 70, see /pricing/): describe a style and get an AI-written song, or provide your own lyrics, or pure instrumental. Use for vocals + lyrics; for instrumental beds use generate_music. Good for brand themes, unboxing BGM, outros. Long generation times (2-4 minutes) are normal. Billed on success only.",
+      "description": "Generate a full song (from 38cr per song, ~2-4 minutes; Lyria 38 / Lyria Pro 39 / MiniMax 45cr per started minute / Mureka 70, see /pricing/): describe a style and get an AI-written song, or provide your own lyrics, or pure instrumental. Use for vocals + lyrics; for instrumental beds use generate_music. Good for brand themes, unboxing BGM, outros. Long generation times (2-4 minutes) are normal. Billed on success only.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -1763,7 +1764,7 @@
               "lyria",
               "lyria-pro"
             ],
-            "description": "lyria-pro=$0.25 (default, Google Lyria 3 Pro, cheapest) | minimax=45cr+ (billed 45cr per output minute) | lyria=30cr flat | mureka=70cr flat (requires your own lyrics)"
+            "description": "minimax=45cr per started minute (default) | lyria=38cr flat (Google Lyria 4, cheapest named tier) | lyria-pro=39cr flat | mureka=70cr flat (requires your own lyrics)"
           }
         },
         "additionalProperties": false,
@@ -1790,7 +1791,7 @@
     },
     {
       "name": "generate_video",
-      "description": "AI video generation (text-to-video or image-to-video), 16 engine tiers. Price = output seconds × tier rate (720p base; 480p×0.6 / 1080p×1.8 / 4k×3.5). Rates cr/s with supported durations: film 30 (2-45s ONE-SHOT, HappyWan native dialogue/Foley/score, 480p/720p) | draft 9 (5-20s) | grok 15 (6/10s) | veo-lite 15 (4/6/8s, audio) | kling-flash 29 (3-20s) | standard 30 (Wan 3.0, 2-30s, audio) | flash 39 (Gemini Omni 3-10s) | grok-v1.5 42 (1-15s) | veo 45 (4/6/8s, audio) | pro 47 (Kling v4, 3-30s, up to 4k) | flux3 51 (5-20s, audio) | hailuo-fast 57 (i2v only, 6/10s) | hailuo 84 (6/10s) | ultra 108 (Seedance 2.5, 4-30s, audio + reference image/audio/video) | veo-pro 120 (4/6/8s, audio) | hailuo-pro 147 (1080p, engine-chosen duration). FILM tier: one prompt → a single continuous take up to 45 seconds WITH native speech, sound effects and score — the longest one-shot tier; a 45s 720p film costs 1350cr ($13.50), so ALWAYS quote first and confirm before running; generation takes 5-15 minutes for long durations. AUDIO: film / standard / veo family / ultra / flux3 have native ambient audio (on by default). grok text-to-video automatically includes engine-added ambient audio (no on/off switch); grok image-to-video outputs a silent track. Other tiers have no audio switch — sound not guaranteed; if the user needs guaranteed sound, pick film/standard/veo, or add a voiceover via generate_speech then edit_video attach_audio. BILLING: charged on DELIVERED seconds — never more than requested. Engines occasionally override the requested duration (observed on grok): if a clip comes back longer it is trimmed to exactly the requested length and billed at that; if shorter, billed on the actual output. The result note reports any adjustment. SEED: only draft/standard/veo tiers accept it; elsewhere it is ignored. Unsupported duration/resolution/aspect values are auto-snapped to the nearest supported one and the result note tells you exactly what changed. Example: standard 720p 5s = 150cr ($1.50); film 720p 15s = 450cr ($4.50). **Quote the duration first, then call**; long tiers take 5-15 minutes — warn the user in advance.",
+      "description": "AI video generation (text-to-video or image-to-video), 16 engine tiers. Price = output seconds × tier rate (720p base; 480p×0.6 / 1080p×1.8 / 4k×3.5). Rates cr/s with supported durations: film 30 (2-45s ONE-SHOT, HappyWan native dialogue/Foley/score, 480p/720p) | draft 9 (5-20s) | grok 15 (6/10s) | veo-lite 15 (4/6/8s, audio) | kling-flash 29 (3-20s) | standard 30 (Wan 3.0, 2-30s, audio) | flash 39 (Gemini Omni 3-10s) | grok-v1.5 42 (1-15s) | veo 45 (4/6/8s, audio) | pro 47 (Kling v4, 3-30s, up to 4k) | flux3 51 (5-20s, audio) | hailuo-fast 57 (i2v only, 6/10s) | hailuo 84 (6/10s) | ultra 115 (Seedance 2.6, 4-30s, audio + reference image/audio/video) | veo-pro 120 (4/6/8s, audio) | hailuo-pro 147 (1080p, engine-chosen duration). FILM tier: one prompt → a single continuous take up to 45 seconds WITH native speech, sound effects and score — the longest one-shot tier; a 45s 720p film costs 1350cr ($13.50), so ALWAYS quote first and confirm before running; generation takes 5-15 minutes for long durations. AUDIO: film / standard / veo family / ultra / flux3 have native ambient audio (on by default). grok text-to-video automatically includes engine-added ambient audio (no on/off switch); grok image-to-video outputs a silent track. Other tiers have no audio switch — sound not guaranteed; if the user needs guaranteed sound, pick film/standard/veo, or add a voiceover via generate_speech then edit_video attach_audio. BILLING: charged on DELIVERED seconds — never more than requested. Engines occasionally override the requested duration (observed on grok): if a clip comes back longer it is trimmed to exactly the requested length and billed at that; if shorter, billed on the actual output. The result note reports any adjustment. SEED: only draft/standard/veo tiers accept it; elsewhere it is ignored. Unsupported duration/resolution/aspect values are auto-snapped to the nearest supported one and the result note tells you exactly what changed. Example: standard 720p 5s = 150cr ($1.50); film 720p 15s = 450cr ($4.50). **Quote the duration first, then call**; long tiers take 5-15 minutes — warn the user in advance.",
       "inputSchema": {
         "type": "object",
         "properties": {
