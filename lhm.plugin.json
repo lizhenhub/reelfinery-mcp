@@ -405,7 +405,7 @@
     },
     {
       "name": "character_consistency",
-      "description": "Character consistency: generate new shots of the same character from its reference stills (Seedance 2.6 reference-to-video, 112cr/s, up to 8s, minimum 336cr). Use for series and multi-scene stories with one recurring character; for one-off talking avatars use create_avatar. Pass a saved character name to reuse its stills (recommended), or pass referenceImages directly. Billed on success only.",
+      "description": "Character consistency: generate new shots of the same character from its reference stills (Seedance 2.6 reference-to-video, 112cr/s, up to 8s, minimum 180cr). Use for series and multi-scene stories with one recurring character; for one-off talking avatars use create_avatar. Pass a saved character name to reuse its stills (recommended), or pass referenceImages directly. Billed on success only.",
       "inputSchema": {
         "type": "object",
         "properties": {
