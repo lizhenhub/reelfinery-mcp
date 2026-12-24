@@ -126,7 +126,7 @@ Tools return finished files as URLs — MP4 video, PNG images, WAV audio, GLB 3D
 
 - [Turn a product photo into a video ad](https://reelfinery.com/use-cases/ai-product-video-generator/) · [UGC ad presenter from a script](https://reelfinery.com/use-cases/ai-ugc-video-generator/) · [Animate any image](https://reelfinery.com/use-cases/animate-an-image/)
 - [ASMR-style product video](https://reelfinery.com/use-cases/asmr-product-video/) · [Vertical TikTok/Twitch clip](https://reelfinery.com/use-cases/make-a-vertical-video-for-tiktok/) · [Talking avatar from a photo](https://reelfinery.com/use-cases/make-a-talking-avatar-from-a-photo/)
-- [Premium voiceover, 251 voices](https://reelfinery.com/use-cases/make-a-premium-voiceover/) · [Interview → transcript](https://reelfinery.com/use-cases/interview-check/) · [Pet photo → portrait video](https://reelfinery.com/use-cases/pet-portrait-from-photo/)
+- [Premium voiceover, 251 voices](https://reelfinery.com/use-cases/make-a-premium-voiceover/) · [Real-estate listing video](https://reelfinery.com/use-cases/real-estate-listing-video/) · [Restaurant dish video](https://reelfinery.com/use-cases/restaurant-dish-video/) · [Car dealer ad](https://reelfinery.com/use-cases/car-dealer-ad-video/)
 - **Full library:** [reelfinery.com/use-cases](https://reelfinery.com/use-cases/) — every page has the exact prompt, the exact tool call, and the exact price.
 
 ## Documentation
