@@ -120,6 +120,15 @@ Full computed price table: [reelfinery.com/pricing](https://reelfinery.com/prici
 
 Tools return finished files as URLs — MP4 video, PNG images, WAV audio, GLB 3D models — ready to post or hand to the next step in your pipeline. Transcription, dubbing and caption tools work on your uploaded footage; image tools accept URLs or base64.
 
+## How-to library — paste-ready prompts, live-computed prices
+
+100+ one-task guides, each with a prompt you can paste into Claude/ChatGPT directly and a price computed from the billing engine before you spend anything:
+
+- [Turn a product photo into a video ad](https://reelfinery.com/use-cases/ai-product-video-generator/) · [UGC ad presenter from a script](https://reelfinery.com/use-cases/ai-ugc-video-generator/) · [Animate any image](https://reelfinery.com/use-cases/animate-an-image/)
+- [ASMR-style product video](https://reelfinery.com/use-cases/asmr-product-video/) · [Vertical TikTok/Twitch clip](https://reelfinery.com/use-cases/make-a-vertical-video-for-tiktok/) · [Talking avatar from a photo](https://reelfinery.com/use-cases/make-a-talking-avatar-from-a-photo/)
+- [Premium voiceover, 251 voices](https://reelfinery.com/use-cases/make-a-premium-voiceover/) · [Interview → transcript](https://reelfinery.com/use-cases/interview-check/) · [Pet photo → portrait video](https://reelfinery.com/use-cases/pet-portrait-from-photo/)
+- **Full library:** [reelfinery.com/use-cases](https://reelfinery.com/use-cases/) — every page has the exact prompt, the exact tool call, and the exact price.
+
 ## Documentation
 
 - **Full docs & connection guides:** [reelfinery.com/docs](https://reelfinery.com/docs/)
